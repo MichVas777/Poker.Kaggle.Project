@@ -17,8 +17,17 @@ This dataset contains numeric values in a `.csv` format. It is made up of 17 fea
 ## Clean Up
 Thankfully this dataset doesn't have any repeating or missing values in it. To avoid using the delta value to determine the profitability, it would be best to drop the features `final_bankroll_bi`, `realized_roi`, and `went_broke` since they provide hints on the outcome of every player. Alongside these, `player_id` and `profitable` can also be removed since one doesn't add any value to the prediction and the other is the target value for this task.
 
+## Visualization
+Below are multiple graphs that compare the features `skill`, `bankroll_mgmt`, `tilt_control`, `study_hours_week`, `tournaments_played` to one another.
+
 ![Pair plot of selected numerical features](graph1.png)
+At first glance, all the graphs look like a mess due to all the 45,000 players in the dataset. It's hard to make out any patters. Since the house always wins in the long run, I understand why most of these graphs appear to have points that spread out evenly. One pattern that I did notice was in the 4 graphs along the left side. I can see that most of the profitable people tend to have a high skill value leading to most of the points being on the right half of the graph.
 
+In the end, a poker player can have either one of two outcomes; they can leave without making a profit or they can succeed. With this as my target, I decided to go with a classification model. As I mentioned in the overview I want to avoid going with the easy route. To avoid this, the features `player_id`, `profitable`, `final_bankroll_bi`, `realized_roi`, and `went_broke` in the dataset would need to be dropped since one is just an identifier, one is the target value we are trying to predict, and the others can result in the model getting an unrealistic perfect score.
 ![Confusion Matrix](confusion_matrix.png)
-
 ![ROC Curve](roc_curve.png)
+
+
+## Overview of files
+- `test.ipynb`: loads the data, the feature table, graphs, cleaning, and trains the model
+- `poker.csv`: dataset (*the webpage doesn't appear anymore so here it is if someone wants to download it*)

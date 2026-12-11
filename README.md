@@ -21,4 +21,4 @@ Thankfully this dataset doesn't have any repeating or missing values in it. To a
 
 ![Confusion Matrix](confusion_matrix.png)
 
-![ROC Curve](roc.png)
+![ROC Curve](roc_curve.png)

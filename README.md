@@ -19,5 +19,6 @@ Thankfully this dataset doesn't have any repeating or missing values in it. To a
 
 ![Pair plot of selected numerical features](graph1.png)
 
-![Confusion Matrix](con.png)
+![Confusion Matrix](confusion.png)
 
+![ROC Curve](roc.png)

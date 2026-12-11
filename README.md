@@ -27,6 +27,7 @@ In the end, a poker player can have either one of two outcomes; they can leave w
 ![Confusion Matrix](confusion_matrix.png)
 ![ROC Curve](roc_curve.png)
 
+The classification model was able to achieve an ROC-AUC score of 98.11%. It was able to predict the non-profitable player (99%), but had trouble predicting the ones that profited (74%). There was a larger number of false positives produced by the RandomForestClassifier. This could be due to the idea that someone with a high skill level can only take advantage of that if they play a lot of tournaments or that a low-skilled player with a high bankroll has a higher chance of winning compared to a highly skilled player with a smaller bankroll.
 
 ## Overview of files
 - `test.ipynb`: loads the data, the feature table, graphs, cleaning, and trains the model

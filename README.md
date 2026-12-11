@@ -17,5 +17,7 @@ This dataset contains numeric values in a `.csv` format. It is made up of 17 fea
 ## Clean Up
 Thankfully this dataset doesn't have any repeating or missing values in it. To avoid using the delta value to determine the profitability, it would be best to drop the features `final_bankroll_bi`, `realized_roi`, and `went_broke` since they provide hints on the outcome of every player. Alongside these, `player_id` and `profitable` can also be removed since one doesn't add any value to the prediction and the other is the target value for this task.
 
-![Description of the graph](graph1.png)
+![Pair plot of selected numerical features](graph1.png)
+
+![Confusion Matrix](con.png)
 
